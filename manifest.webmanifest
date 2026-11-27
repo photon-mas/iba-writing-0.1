@@ -1,0 +1,33 @@
+{
+ "name": "Photon IBA Writing",
+ "short_name": "IBA Writing",
+ "description": "Photon IBA Writing: the written part of the IBA (University of Dhaka) BBA, MBA and EMBA admission tests. A thinking method, format blueprints, every past written prompt with a plan and model answer, a timed practice desk, newspaper style, mistakes and rescue, uncommon topics and a topic radar.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F7F1E3",
+ "theme_color": "#0A1330",
+ "lang": "en-GB",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
